@@ -1,0 +1,19 @@
+<DOCTYPE html>
+	<html>
+		<head>
+			<title>Subtle Foreshadowing..</title>
+			<style>
+				#foreshadowing:hover {
+					background-color: lightpink;
+				}
+				#death {
+					color: white;
+				}
+			</style>
+		</head>
+		<body>
+			<h1 id = "foreshadowing">Nothing will go wrong.. right? <span id = "death">subtle foreshadowing*</span></h1>
+			<h2>hover over the message!</h2>
+
+		</body>
+	</html>
